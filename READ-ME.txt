@@ -1,0 +1,16 @@
+ANTONY EMMANUEL JAMES A - DATA ENGINEER PORTFOLIO
+
+This is a standalone, no-install portfolio for Windows.
+No Node.js, npm, React, or terminal commands are required.
+
+HOW TO OPEN:
+1. Extract this ZIP file.
+2. Open the Antony_Portfolio_No_Install folder.
+3. Double-click index.html.
+4. It opens in your default browser (Chrome recommended).
+
+Keep antony-hero.jpeg and the icons folder beside index.html; both are used by the portfolio.
+The Resume button downloads the included PDF.
+Internet is only needed for external GitHub/LinkedIn links. The portfolio itself works offline.
+
+MCA duration updated to 2025-2027.

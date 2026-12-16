@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <path d="M10 6h44l-4 45-18 7-18-7z" fill="#1572B6"/>
+  <path d="M20 17h27l-.7 7H27l.5 6h18l-2 17-11.5 4-11.5-4-1-9h7l.5 4 5 1.5 5-1.5.6-6H21z" fill="#E8F5FF"/>
+  <text x="33" y="27" fill="#1572B6" font-family="Arial,sans-serif" font-size="11" font-weight="900" text-anchor="middle">3</text>
+</svg>
